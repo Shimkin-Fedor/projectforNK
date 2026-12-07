@@ -17,6 +17,8 @@ namespace projectforNK
         public int dx;
         public int dy;
         public bool Pressed;
+
+        
         public Shape(int xx, int yy)
         {
             x = xx;
